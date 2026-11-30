@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deepseek-web-agent"
+version = "1.0.0"
+description = "A terminal web research agent powered by DeepSeek function calling"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+deepseek-agent = "ds_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ds_agent*"]
+
